@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  主题包分享用的路径。
+  只放出 cache/themepack 这一层 —— 整个 cache 都放出去等于把 HUD 帧、临时文件
+  也一起给了对方，没必要。
+-->
+<paths>
+    <cache-path name="themepack" path="themepack/" />
+    <files-path name="themes" path="themes/" />
+</paths>
